@@ -3,8 +3,6 @@
 # Franco Testi
 ### Estudiante de Ingeniería en Sistemas de Información (UTN FRRo) · Rosario, Argentina
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Franco%20Testi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francotesti/)
-
 Orientado al desarrollo de software **Full Stack y Backend**, con foco en arquitectura en capas, integración de APIs, testing automatizado y trabajo en equipo con Git. En bases de datos trabajo modelado relacional y consultas **SQL** con **MySQL Workbench**, además de utilizar **PostgreSQL** y **SQL Server** en el desarrollo de aplicaciones.
 
 ---
